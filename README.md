@@ -80,6 +80,7 @@ struct LanYU: Developer {
 
 | Project | Description | Stack |
 |---|---|---|
+| [**FaceFrame**](https://github.com/yulan/FaceFrame) | Learning project, in progress: real-time glasses try-on with the front camera. AVFoundation captures the frames, Vision finds the pupils and SwiftUI draws the glasses. Zero third-party dependencies | Swift 6 · SwiftUI · AVFoundation · Vision · Swift Testing |
 | [**OpenWeatherMVVM-C**](https://github.com/yulan/OpenWeatherMVVM-C) | Weather + Instagram-style city stories, rebuilt with MVVM-C on Clean Architecture: compiler-enforced layers in a local SPM package, offline cache, zero third-party dependencies | Swift 6 · SwiftUI · `@Observable` · Swift Testing |
 | [**OpenWeatherTCATest**](https://github.com/yulan/OpenWeatherTCATest) | Weather app demonstrating data fetching and UI interactions with The Composable Architecture, backed by the OpenWeather API | Swift · TCA |
 | [**OodriveFoldersApplication**](https://github.com/yulan/OodriveFoldersApplication) | File-manager app: browse, create and delete folders, download files and open them in other apps | Swift |
@@ -91,7 +92,7 @@ struct LanYU: Developer {
 ### 📊 Top languages
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yulan&layout=compact&hide_border=true&theme=transparent&title_color=F05138&text_color=8b949e" alt="Top languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yulan&layout=compact&hide_border=true&theme=transparent&title_color=F05138&text_color=8b949e" alt="Top languages" />
 </div>
 
 ---
