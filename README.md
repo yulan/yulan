@@ -80,6 +80,7 @@ struct LanYU: Developer {
 
 | Project | Description | Stack |
 |---|---|---|
+| [**Realtime-Voice-iOS**](https://github.com/yulan/Realtime-Voice-iOS) | Unofficial sample app for spoken conversations with the OpenAI Realtime API over WebRTC: ephemeral keys, hands-free turn-taking, echo-aware barge-in, and a goodbye that lets the AI finish its closing sentence. MVVM + Coordinator around one conversation engine | Swift 6 · SwiftUI · WebRTC · `@Observable` · XCTest |
 | [**FaceFrame**](https://github.com/yulan/FaceFrame) | Learning project, in progress: real-time glasses try-on with the front camera. AVFoundation captures the frames, Vision finds the pupils and SwiftUI draws the glasses. Zero third-party dependencies | Swift 6 · SwiftUI · AVFoundation · Vision · Swift Testing |
 | [**OpenWeatherMVVM-C**](https://github.com/yulan/OpenWeatherMVVM-C) | Weather + Instagram-style city stories, rebuilt with MVVM-C on Clean Architecture: compiler-enforced layers in a local SPM package, offline cache, zero third-party dependencies | Swift 6 · SwiftUI · `@Observable` · Swift Testing |
 | [**OpenWeatherTCATest**](https://github.com/yulan/OpenWeatherTCATest) | Weather app demonstrating data fetching and UI interactions with The Composable Architecture, backed by the OpenWeather API | Swift · TCA |
